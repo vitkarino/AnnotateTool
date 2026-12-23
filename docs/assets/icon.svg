@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 128 128">
-  <rect width="128" height="128" rx="32" fill="#bda5ff"/>
-  <g fill="none" stroke="#251941" stroke-width="10" stroke-linecap="round">
-    <path d="M24 48V32Q24 24 32 24H48M80 24H96Q104 24 104 32V48M24 80V96Q24 104 32 104H48"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <defs><path id="corners" d="M12 40V20Q12 12 20 12H40M76 12H96Q104 12 104 20V40M12 76V96Q12 104 20 104H40"/></defs>
+    <use href="#corners" fill="none" stroke="white" stroke-width="20"/>
+    <use href="#corners" fill="none" stroke="#181818" stroke-width="12"/>
+    <path d="M44 44 122 74 88 88 74 122Z" fill="#181818" stroke="white" stroke-width="6"/>
   </g>
-  <path d="M48 44 112 69 84 81 72 108Z" fill="#251941"/>
 </svg>

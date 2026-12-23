@@ -1,31 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="360" viewBox="0 0 1440 360" role="img" aria-labelledby="title">
-  <title id="title">AnnotateTool — a comment on a selected checkout button</title>
-  <defs>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="12" cy="12" r="1.5" fill="#53456f"/>
-    </pattern>
-  </defs>
-  <rect width="1440" height="360" rx="26" fill="#19142b"/>
-  <path fill="url(#dots)" d="M792 0h624q24 0 24 24v312q0 24-24 24H792Z"/>
-  <g transform="translate(76 116)">
-    <rect width="128" height="128" rx="32" fill="#bda5ff"/>
-    <path d="M24 48V32Q24 24 32 24H48M80 24H96Q104 24 104 32V48M24 80V96Q24 104 32 104H48" fill="none" stroke="#251941" stroke-width="10" stroke-linecap="round"/>
-    <path d="M48 44 112 69 84 81 72 108Z" fill="#251941"/>
-  </g>
-  <g font-family="Arial, Helvetica, sans-serif">
-    <text x="238" y="212" font-size="94" font-weight="700" letter-spacing="-4" fill="#faf8ff">AnnotateTool</text>
-    <g fill="none" stroke="#9281e6" stroke-dasharray="5 7">
-      <path d="M960 0v360M1248 0v360M792 156h648M792 252h648"/>
+  <title id="title">AnnotateTool — cursor hovering over the selected logo</title>
+  <style>
+    svg { color: #181818 }
+    @media (prefers-color-scheme: dark) { svg { color: #f5f5f5 } }
+  </style>
+  <g stroke="currentColor" fill="none">
+    <path d="M182 70H1258M182 290H1258M242 10V350M1198 10V350" stroke-dasharray="6 8" stroke-opacity=".35" stroke-width="2"/>
+    <rect x="242" y="70" width="956" height="220" stroke-width="3"/>
+    <path d="M232 60h20v20h-20ZM1188 60h20v20h-20ZM232 280h20v20h-20ZM1188 280h20v20h-20Z" fill="white" stroke-width="3"/>
+    <g transform="translate(282 108) scale(1.2)" stroke-linejoin="round">
+      <path d="M12 40V20Q12 12 20 12H40M76 12H96Q104 12 104 20V40M12 76V96Q12 104 20 104H40" stroke-width="12" stroke-linecap="round"/>
+      <path d="M44 44 122 74 88 88 74 122Z" fill="currentColor" stroke="none"/>
     </g>
-    <rect x="960" y="156" width="288" height="96" rx="2" fill="#322854" stroke="#ad98ff" stroke-width="3"/>
-    <rect x="972" y="168" width="264" height="72" rx="14" fill="#bda5ff"/>
-    <text x="1104" y="214" text-anchor="middle" font-size="29" font-weight="bold" fill="#24183f">Checkout</text>
-    <path d="M954 150h12v12h-12ZM1242 150h12v12h-12ZM954 246h12v12h-12ZM1242 246h12v12h-12Z" fill="#fff" stroke="#9276ff" stroke-width="2"/>
-    <path fill="#faf8ff" d="M902 53h333q16 0 16 16v32q0 16-16 16h-219l-17 17v-17h-97q-16 0-16-16V69q0-16 16-16Z"/>
-    <text x="910" y="93" font-size="24" fill="#24183f">Full width on mobile</text>
-    <circle cx="1218" cy="85" r="19" fill="#7146da"/>
-    <path d="m1209 85 6 6 11-12" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-    <text x="960" y="290" font-family="Menlo, monospace" font-size="20" fill="#d4c6ff">button.checkout</text>
-    <path d="M1198 220 1280 252 1244 267 1229 302Z" fill="#24183f" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
   </g>
+  <text x="458" y="222" font-family="Arial, Helvetica, sans-serif" font-size="118" textLength="693" lengthAdjust="spacingAndGlyphs" font-weight="700" letter-spacing="-5" fill="currentColor">AnnotateTool</text>
 </svg>
