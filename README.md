@@ -1,7 +1,5 @@
 # ![AnnotateTool](docs/assets/banner.svg)
 
-A Chromium extension for pinning comments to page elements, previewing CSS changes, and sending both to Codex or Claude Code.
-
 ## Load the extension
 
 1. Open `chrome://extensions` in Chrome 114+ and enable **Developer mode**.
@@ -9,17 +7,6 @@ A Chromium extension for pinning comments to page elements, previewing CSS chang
 3. Open your app, click the AnnotateTool icon, then click an element.
 
 The picker, comments, and style editor work without an agent. No build step required.
-
-## Try it on a checkout button
-
-| What you want to do | How |
-| --- | --- |
-| Leave a note | Type “Full width on mobile” and press <kbd>Enter</kbd>. |
-| Preview the change | Open **Edit styles → CSS** and enter `width: 100%;`. |
-| Adjust the spacing | Switch to **Design** and change the padding. |
-| Review your notes | Click the comment count in the toolbar. |
-
-The preview only affects the current page. For a mobile-only change, send the note alone. An agent treats any CSS you include as an explicit request to apply it.
 
 ## Send changes to your project
 
