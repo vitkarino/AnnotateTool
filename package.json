@@ -1,0 +1,8 @@
+{
+  "name": "annotatetool",
+  "version": "0.1.0",
+  "description": "Local native messaging host for AnnotateTool",
+  "bin": { "annotatetool": "./backend/install.mjs" },
+  "files": ["backend", "extension/manifest.json"],
+  "engines": { "node": ">=20.11" }
+}
