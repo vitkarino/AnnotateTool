@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "AnnotateTool",
+  "description": "Pick a page element and inspect its tag and CSS classes.",
+  "version": "0.1.0",
+  "minimum_chrome_version": "114",
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "nativeMessaging"
+  ],
+  "web_accessible_resources": [{
+    "resources": ["claude.png", "openai.svg"],
+    "matches": ["http://*/*", "https://*/*"]
+  }],
+  "action": {
+    "default_title": "Toggle AnnotateTool"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArX9BYgqxr1JJr/7JquzJYnNLGN3CE6priTndgEJ8h55doa537g3UwILuKlf8pVsDC5Np69LEOFGD/Ldb4D1FArb2bqQn53AW5aL5lQror1/LlzvZ1FRiSx5HTO07vv3ChPTup9/20HVbfIcAurK6a6uCs+j1wb0OokuEe1qgh5W9d6+bpniH6tr1VMWfIER2bkEcG0vRL6SIPBUVadDeCaMWW0Wlt4f2Rf9hsFVAt8V47IEOZAh2sz6YHPOV+9S+W+2WtvU1j37ImEWN1zGQ1x7gcLj+Iv32Q8Ai6HRq62QV6Fkl2QiwcfCPan8yxuKFHMHpD1mrnppVYdgkkhDfYQIDAQAB"
+}
